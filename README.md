@@ -4,10 +4,9 @@
 ## Presentación Personal
 
 ### Datos Personales
-- Mi nombre es:
-- Vivo en
+Hola me llamo Roman Borcic,tengo 20 años,vivo en bella vista y este es mi cuarto cuatrimestre de la carrera
 
 
 ### Otra Información
-- Este es mi primer contacto con github
-- Tengo un gato que se llama Timoteol
+- Nunca use github
+- Me gustan los videojuegos
